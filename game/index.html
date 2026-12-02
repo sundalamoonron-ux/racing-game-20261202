@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ridge Grand Prix</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #10160f; }
+  #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  #game { display: block; background: #2e6b34; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Ember Ridge Grand Prix: a top-down racing game. Steer with arrow keys or WASD, accelerate with up, brake with down. Race three laps against three rivals."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript><p style="color:#fff;font-family:sans-serif;padding:1em">Ember Ridge Grand Prix needs JavaScript to run.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
